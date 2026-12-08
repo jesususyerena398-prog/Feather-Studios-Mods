@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "Iceberg-1.20.1-forge-1.1.25.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/Iceberg-1.20.1-forge-1.1.25.jar",
-      "sha256": "91ad6b459e0c7a16a9f3dc90230248a696600ceec6646aa23263559b8648dbc3"
+      "name": "immersivedamageindicators-forge-1.0.0-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/immersivedamageindicators-forge-1.0.0-1.20.1.jar",
+      "sha256": "767a7e5b4794d0fbc877e9226c9a7f90eb080319b3dd37ad5328e18541a78b45"
     }
   ]
 }
