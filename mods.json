@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "OctoLib-FORGE-0.5.0.2+1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/OctoLib-FORGE-0.5.0.2%2B1.20.1.jar",
-      "sha256": "ba29d707cb19c718f39a035218bab3f72046f734943a9be5d30efff82345b259"
+      "name": "PaperSafioAddonMute.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/PaperSafioAddonMute.jar",
+      "sha256": "66bcd408c09e49ad4341713221f257e87f26f04d4984b89f0fe3e80e16878e15"
     }
   ]
 }
