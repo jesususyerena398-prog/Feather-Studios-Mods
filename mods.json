@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "ItemBorders-1.20.1-forge-1.2.2.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/ItemBorders-1.20.1-forge-1.2.2.jar",
-      "sha256": "23710606b68c5367ef28d2efa55d8efc4a7d1df8ac1f232e4327977cd1a16b56"
+      "name": "lootbeams-1.20.1-1.2.2.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/lootbeams-1.20.1-1.2.2.jar",
+      "sha256": "89e37fdc2d93833a587cdbce021d4fd4fcd7b7389624df43b51296729bf82fa0"
     }
   ]
 }
