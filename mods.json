@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "immersivemessages-forge-1.0.18-1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/immersivemessages-forge-1.0.18-1.20.1.jar",
-      "sha256": "ae135add526bfa94a92f05be11df045d1d808a84014262cd6d771bf92ff63643"
+      "name": "ImmersiveUI-FORGE-0.3.0.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/ImmersiveUI-FORGE-0.3.0.jar",
+      "sha256": "7295ae6681b178ed633e951b1f4478d15b2ed7b13836038caf7d3c9427fff1ff"
     }
   ]
 }
