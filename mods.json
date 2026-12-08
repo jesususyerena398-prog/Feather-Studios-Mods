@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "entityculling-forge-1.12.2-mc1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/entityculling-forge-1.12.2-mc1.20.1.jar",
-      "sha256": "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"
+      "name": "entity_model_features-3.3.12-1.20.1-forge.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/entity_model_features-3.3.12-1.20.1-forge.jar",
+      "sha256": "d7caedcb7c848d605a9f075c71e0d13ad5194326e55a6f45a50a97a3d8d87920"
     }
   ]
 }
