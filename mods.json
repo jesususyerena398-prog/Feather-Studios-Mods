@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "PaperSafioGuns.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/PaperSafioGuns.jar",
-      "sha256": "3ed5ca408bb461fc6c6b9d724af38fcd358cb80e899d0c53f41bb3fc852b3677"
+      "name": "PaperSafioTikis.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/PaperSafioTikis.jar",
+      "sha256": "e9a79ff5b72f7721ef292aa1300abf4ff922e9165f46519fa7149911ebdabbfc"
     }
   ]
 }
