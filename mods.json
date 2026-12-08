@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
-      "sha256": "ffaac96e37e6fa950080e2eb4aa361aa8b7bd6c4370862f39893ac2d266d7c14"
+      "name": "entityculling-forge-1.12.2-mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/entityculling-forge-1.12.2-mc1.20.1.jar",
+      "sha256": "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d"
     }
   ]
 }
