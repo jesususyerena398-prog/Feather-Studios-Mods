@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "FeatherTeamUtils.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/FeatherTeamUtils.jar",
-      "sha256": "d3f7d4ae05f32ec6d7971416631bc71844621a741f6989252fd71c87b84e7b2f"
+      "name": "ferritecore-6.0.1-forge.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/ferritecore-6.0.1-forge.jar",
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
     }
   ]
 }
