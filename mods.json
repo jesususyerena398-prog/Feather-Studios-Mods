@@ -3,11 +3,5 @@
   "minecraft": "1.20.1",
   "loader": "forge",
   "forge": "47.4.28",
-  "mods": [
-    {
-      "name": "watermedia-3.0.4.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/watermedia-3.0.4.jar",
-      "sha256": "1dc4a334d421792baaf56eff7fac4e0f999bbd702be5a41ab8a0ab48b747680f"
-    }
-  ]
+  "mods": []
 }
