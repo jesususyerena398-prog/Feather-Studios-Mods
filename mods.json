@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "easycustomcraft-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/easycustomcraft-1.0.0.jar",
-      "sha256": "c702adf81763ba1ea39aeafb09490941befc6d545b0f1c94047d6ba304bea959"
+      "name": "embeddium-0.3.31+mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/embeddium-0.3.31%2Bmc1.20.1.jar",
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
     }
   ]
 }
