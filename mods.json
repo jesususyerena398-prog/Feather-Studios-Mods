@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "trashslot-forge-1.20.1-15.1.5.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/trashslot-forge-1.20.1-15.1.5.jar",
-      "sha256": "24836ac5f005e0c9fa5acd05fa362bb37c2ce3f4f646f8075b11b00ed1616fab"
+      "name": "txnilib-forge-1.0.24-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/txnilib-forge-1.0.24-1.20.1.jar",
+      "sha256": "71ca69345ef763903213e0b0db3c9c07d2a090ad311d1de66c31798a813a9d0e"
     }
   ]
 }
