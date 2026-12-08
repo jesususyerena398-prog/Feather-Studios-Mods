@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "immersive_paintings-0.6.13+1.20.1-forge.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/immersive_paintings-0.6.13%2B1.20.1-forge.jar",
-      "sha256": "069d5dffa4060d965899e607fad725c4d80a8086cef64f1d7563259b0a070633"
+      "name": "ItemBorders-1.20.1-forge-1.2.2.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/ItemBorders-1.20.1-forge-1.2.2.jar",
+      "sha256": "23710606b68c5367ef28d2efa55d8efc4a7d1df8ac1f232e4327977cd1a16b56"
     }
   ]
 }
