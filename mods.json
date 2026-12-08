@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "immersivedamageindicators-forge-1.0.0-1.20.1.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/immersivedamageindicators-forge-1.0.0-1.20.1.jar",
-      "sha256": "767a7e5b4794d0fbc877e9226c9a7f90eb080319b3dd37ad5328e18541a78b45"
+      "name": "immersivehotbar-1.3.0-forge-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/immersivehotbar-1.3.0-forge-1.20.1.jar",
+      "sha256": "7b09ae514426b6248fa7c9595a65118c689f51905dc60872bea8648abcbba36f"
     }
   ]
 }
