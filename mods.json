@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "PaperSafioAddonMute.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/PaperSafioAddonMute.jar",
-      "sha256": "66bcd408c09e49ad4341713221f257e87f26f04d4984b89f0fe3e80e16878e15"
+      "name": "PaperSafioEmotes.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/PaperSafioEmotes.jar",
+      "sha256": "5ca931686996f341e2ee695025ccd3d84532f6c7390aa98de9ee01763a5c7bf5"
     }
   ]
 }
