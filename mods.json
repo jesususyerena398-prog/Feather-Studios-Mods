@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/rubidium-extra-0.5.4.4%2Bmc1.20.1-build.131.jar",
-      "sha256": "32c28582040dfab4e167542bf319107296e9eff3cb17f4f576eba036f2d256da"
+      "name": "trashslot-forge-1.20.1-15.1.5.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/trashslot-forge-1.20.1-15.1.5.jar",
+      "sha256": "24836ac5f005e0c9fa5acd05fa362bb37c2ce3f4f646f8075b11b00ed1616fab"
     }
   ]
 }
