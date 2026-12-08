@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "PaperSafioEmotes.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/PaperSafioEmotes.jar",
-      "sha256": "5ca931686996f341e2ee695025ccd3d84532f6c7390aa98de9ee01763a5c7bf5"
+      "name": "PaperSafioGuns.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/PaperSafioGuns.jar",
+      "sha256": "3ed5ca408bb461fc6c6b9d724af38fcd358cb80e899d0c53f41bb3fc852b3677"
     }
   ]
 }
