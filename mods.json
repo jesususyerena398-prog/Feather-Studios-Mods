@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "CustomPlayerModels-1.20-0.6.27a.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/CustomPlayerModels-1.20-0.6.27a.jar",
-      "sha256": "f4964fb5b008eea1401853c6ba19a623b5fd6f10e3e14c77d686d999a0bb7c42"
+      "name": "easycustomcraft-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/easycustomcraft-1.0.0.jar",
+      "sha256": "c702adf81763ba1ea39aeafb09490941befc6d545b0f1c94047d6ba304bea959"
     }
   ]
 }
