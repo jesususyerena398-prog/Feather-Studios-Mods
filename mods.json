@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "entity_texture_features-7.2.7-1.20.1-forge.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/entity_texture_features-7.2.7-1.20.1-forge.jar",
-      "sha256": "9a1a335b50026c1a2770254cd5f89f2f5c85f35a0a8ffeb1de9663c8b356c588"
+      "name": "FeatherTeamUtils.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/FeatherTeamUtils.jar",
+      "sha256": "d3f7d4ae05f32ec6d7971416631bc71844621a741f6989252fd71c87b84e7b2f"
     }
   ]
 }
