@@ -5,9 +5,9 @@
   "forge": "47.4.28",
   "mods": [
     {
-      "name": "PaperSafioTikis.jar",
-      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/PaperSafioTikis.jar",
-      "sha256": "e9a79ff5b72f7721ef292aa1300abf4ff922e9165f46519fa7149911ebdabbfc"
+      "name": "PaperSafiovisuals2.jar",
+      "url": "https://raw.githubusercontent.com/jesususyerena398-prog/Feather-Studios-Mods/main/mods/PaperSafiovisuals2.jar",
+      "sha256": "4518779a31b6c2abb92c98b5ad17ef3d60177df68626bfc86c44de2764913c2b"
     }
   ]
 }
